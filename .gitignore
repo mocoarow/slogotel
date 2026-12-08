@@ -34,3 +34,6 @@ coverage.out
 
 plan.md
 .claude/
+
+# commitlint
+node_modules/
