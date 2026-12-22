@@ -1,6 +1,7 @@
 # slogotel
 
 [![Test](https://img.shields.io/github/actions/workflow/status/mocoarow/slogotel/ci.yml?branch=main&event=push&logo=github&label=test)](https://github.com/mocoarow/slogotel/actions/workflows/ci.yml)
+[![Codecov](https://img.shields.io/codecov/c/github/mocoarow/slogotel?logo=codecov)](https://codecov.io/gh/mocoarow/slogotel)
 [![Go Reference](https://pkg.go.dev/badge/github.com/mocoarow/slogotel.svg)](https://pkg.go.dev/github.com/mocoarow/slogotel)
 [![Release](https://img.shields.io/github/v/release/mocoarow/slogotel?logo=github)](https://github.com/mocoarow/slogotel/releases/latest)
 [![Go Version](https://img.shields.io/github/go-mod/go-version/mocoarow/slogotel?logo=go)](go.mod)
